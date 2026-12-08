@@ -1,0 +1,293 @@
+{
+  "title": "Inventario degli arredi scolastici",
+  "description": "Catalogo di arredi per aula, con quantità e stato di conservazione per supportare verifiche e interventi.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "arredi-per-aula",
+      "title": "Arredi per aula",
+      "description": "Catalogo degli arredi suddivisi per aula e tipologia.",
+      "metrics": [
+        {
+          "label": "Arredi registrati",
+          "value": "24"
+        },
+        {
+          "label": "In buono stato",
+          "value": "14"
+        },
+        {
+          "label": "Da riparare",
+          "value": "7"
+        },
+        {
+          "label": "Da sostituire",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Categoria",
+        "Aula",
+        "Arredo",
+        "Quantità",
+        "Stato di conservazione"
+      ],
+      "rows": [
+        [
+          "Sedute",
+          "Aula Lumo",
+          "Sedia",
+          "24",
+          "Buono"
+        ],
+        [
+          "Banchi",
+          "Aula Lumo",
+          "Banco singolo",
+          "12",
+          "Buono"
+        ],
+        [
+          "Sedute",
+          "Aula Vela",
+          "Sedia",
+          "22",
+          "Da riparare"
+        ],
+        [
+          "Banchi",
+          "Aula Vela",
+          "Banco singolo",
+          "11",
+          "Buono"
+        ],
+        [
+          "Contenitori",
+          "Aula Nubi",
+          "Scaffale basso",
+          "2",
+          "Da sostituire"
+        ],
+        [
+          "Sedute",
+          "Aula Nubi",
+          "Sedia",
+          "20",
+          "Buono"
+        ],
+        [
+          "Superfici",
+          "Aula Brina",
+          "Lavagna",
+          "1",
+          "Da riparare"
+        ],
+        [
+          "Contenitori",
+          "Aula Brina",
+          "Armadio",
+          "2",
+          "Buono"
+        ]
+      ],
+      "form": [
+        "Categoria",
+        "Aula",
+        "Arredo",
+        "Quantità",
+        "Stato di conservazione"
+      ]
+    },
+    {
+      "id": "arredi-comuni",
+      "title": "Arredi degli spazi comuni",
+      "description": "Dotazioni registrate nei locali condivisi della scuola.",
+      "metrics": [
+        {
+          "label": "Arredi registrati",
+          "value": "18"
+        },
+        {
+          "label": "In buono stato",
+          "value": "11"
+        },
+        {
+          "label": "Da riparare",
+          "value": "5"
+        },
+        {
+          "label": "Da sostituire",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Categoria",
+        "Locale",
+        "Arredo",
+        "Quantità",
+        "Stato di conservazione"
+      ],
+      "rows": [
+        [
+          "Sedute",
+          "Atrio Lumo",
+          "Panca",
+          "3",
+          "Buono"
+        ],
+        [
+          "Contenitori",
+          "Atrio Lumo",
+          "Cestino",
+          "4",
+          "Da riparare"
+        ],
+        [
+          "Superfici",
+          "Biblioteca Vela",
+          "Tavolo",
+          "2",
+          "Buono"
+        ],
+        [
+          "Sedute",
+          "Biblioteca Vela",
+          "Sedia",
+          "8",
+          "Buono"
+        ],
+        [
+          "Contenitori",
+          "Sala Nubi",
+          "Armadio",
+          "1",
+          "Da sostituire"
+        ],
+        [
+          "Superfici",
+          "Sala Nubi",
+          "Tavolo",
+          "1",
+          "Da riparare"
+        ],
+        [
+          "Sedute",
+          "Refettorio Brina",
+          "Panca",
+          "6",
+          "Buono"
+        ],
+        [
+          "Contenitori",
+          "Refettorio Brina",
+          "Scaffale",
+          "2",
+          "Da riparare"
+        ]
+      ],
+      "form": [
+        "Categoria",
+        "Locale",
+        "Arredo",
+        "Quantità",
+        "Stato di conservazione"
+      ]
+    },
+    {
+      "id": "verifiche-conservazione",
+      "title": "Verifiche di conservazione",
+      "description": "Elenco dei controlli periodici sugli arredi e degli interventi necessari.",
+      "metrics": [
+        {
+          "label": "Verifiche registrate",
+          "value": "16"
+        },
+        {
+          "label": "Senza interventi",
+          "value": "9"
+        },
+        {
+          "label": "Interventi necessari",
+          "value": "5"
+        },
+        {
+          "label": "Sostituzioni indicate",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Categoria",
+        "Ambiente",
+        "Arredo",
+        "Quantità",
+        "Stato di conservazione"
+      ],
+      "rows": [
+        [
+          "Sedute",
+          "Aula Lumo",
+          "Sedia",
+          "24",
+          "Buono"
+        ],
+        [
+          "Banchi",
+          "Aula Vela",
+          "Banco singolo",
+          "11",
+          "Da riparare"
+        ],
+        [
+          "Contenitori",
+          "Aula Nubi",
+          "Armadio",
+          "1",
+          "Da sostituire"
+        ],
+        [
+          "Superfici",
+          "Aula Brina",
+          "Lavagna",
+          "1",
+          "Da riparare"
+        ],
+        [
+          "Sedute",
+          "Biblioteca Vela",
+          "Sedia",
+          "8",
+          "Buono"
+        ],
+        [
+          "Contenitori",
+          "Atrio Lumo",
+          "Cestino",
+          "4",
+          "Da riparare"
+        ],
+        [
+          "Superfici",
+          "Sala Nubi",
+          "Tavolo",
+          "1",
+          "Da riparare"
+        ],
+        [
+          "Sedute",
+          "Refettorio Brina",
+          "Panca",
+          "6",
+          "Buono"
+        ]
+      ],
+      "form": [
+        "Categoria",
+        "Ambiente",
+        "Arredo",
+        "Quantità",
+        "Stato di conservazione"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
